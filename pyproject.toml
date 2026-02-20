@@ -1,0 +1,16 @@
+[project]
+name = "docfuture-scraper"
+version = "0.1.0"
+description = "Scraper to download serialized web fiction as EPUBs"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "ebooklib>=0.18",
+    "lxml>=5.1",
+    "pytumblr>=0.1.2",
+    "pyyaml>=6.0",
+    "requests-oauthlib>=2.0",
+    "requests>=2.31",
+    "tqdm>=4.66",
+    "beautifulsoup4>=4.12",
+]
